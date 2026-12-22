@@ -1,3 +1,4 @@
+import { basicEmbed } from './embedSnippet';
 import { DEMO_EXPERIENCE_ID } from '$lib/constants';
 import type { ExampleKind, ExampleMetadata } from '$lib/examples';
 import type { SupportedFramework } from '$lib/frameworks';
@@ -136,7 +137,7 @@ Adapt:
 Source repo folder: ${example.githubPath}/sveltekit
 
 Preserve:
-- \`<Experience experienceId="…" />\` from \`@liforma/client/svelte\`
+- \`<Experience experienceId="…" preview />\` from \`@liforma/client/svelte\`
 - one public experience id (no lesson catalogue)
 - TypeScript and normal CSS (no Tailwind)
 
@@ -298,7 +299,7 @@ Source repo folder: ${example.githubPath}/vanilla
 
 Preserve:
 - CDN script: https://cdn.liforma.ai/sdk/v2/client.js
-- \`<liforma-experience experience-id="..." />\` embed
+- \`<liforma-experience experience-id="..." preview></liforma-experience>\` embed
 - one public experience id (no lesson catalogue)
 - copy-paste friendly structure (index.html + app.js)
 
@@ -349,7 +350,7 @@ Source repo folder: ${example.githubPath}/vanilla
 
 Preserve:
 - CDN script: https://cdn.liforma.ai/sdk/v2/client.js
-- \`<liforma-experience experience-id="..." />\` embed
+- \`<liforma-experience experience-id="..." preview></liforma-experience>\` embed
 - lesson list with close-before-switch behaviour
 - learning goal card, session controls, session notes
 - copy-paste friendly structure (index.html + app.js)
@@ -521,7 +522,7 @@ Adapt:
 Source repo folder: ${folder}
 
 Preserve:
-- \`<Experience experienceId="…" />\` from \`@liforma/client/react\`
+- \`<Experience experienceId="…" preview />\` from \`@liforma/client/react\`
 ${nextNote}
 - one public experience id (no lesson catalogue, no sessionEndpoint)
 - TypeScript and normal CSS (no Tailwind)
@@ -648,28 +649,7 @@ export function exampleOverviewBullets(kind: ExampleKind): string[] {
 }
 
 export function frameworkEmbedSnippet(kind: ExampleKind, frameworkSlug: string): string {
-	if (kind === 'embed' && frameworkSlug === 'sveltekit') {
-		return `<script>
-  import { Experience } from '@liforma/client/svelte';
-</script>
-
-<Experience experienceId="${DEMO_EXPERIENCE_ID}" />`;
-	}
-
-	if (kind === 'embed' && (frameworkSlug === 'nextjs' || frameworkSlug === 'react-vite')) {
-		const nextClient = frameworkSlug === 'nextjs' ? `'use client';\n\n` : '';
-		return `${nextClient}import { Experience } from '@liforma/client/react';
-
-export function Demo() {
-  return <Experience experienceId="${DEMO_EXPERIENCE_ID}" />;
-}`;
-	}
-
-	if (kind === 'embed') {
-		return `<script src="https://cdn.liforma.ai/sdk/v2/client.js"><\\/script>
-
-<liforma-experience experience-id="${DEMO_EXPERIENCE_ID}"></liforma-experience>`;
-	}
+	if (kind === 'embed') return basicEmbed(frameworkSlug, DEMO_EXPERIENCE_ID);
 
 	if (kind === 'widget' && frameworkSlug === 'sveltekit') {
 		return `<script>
@@ -705,7 +685,7 @@ export function Demo() {
 	}
 
 	if (kind === 'widget') {
-		return `<script src="https://cdn.liforma.ai/sdk/v2/client.js"><\\/script>
+		return `<script src="https://cdn.liforma.ai/sdk/v2/client.js"></script>
 
 <liforma-experience-widget
   experience-id="${DEMO_EXPERIENCE_ID}"
@@ -725,7 +705,7 @@ export function Demo() {
 <Experience experienceId={lesson.experienceId} />`;
 	}
 
-	return `<script src="https://cdn.liforma.ai/sdk/v2/client.js"><\\/script>
+	return `<script src="https://cdn.liforma.ai/sdk/v2/client.js"></script>
 
 <!-- experience-id comes from the selected lesson / session config -->
 <liforma-experience experience-id="\${lesson.experienceId}"></liforma-experience>`;

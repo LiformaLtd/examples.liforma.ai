@@ -1,3 +1,4 @@
+import { externalLinks } from './constants';
 import type { SupportedFramework } from '$lib/frameworks';
 
 /** Drives gallery copy and framework detail pages. */
@@ -38,7 +39,7 @@ export const examples: ExampleMetadata[] = [
 		slug: 'basic-embed',
 		title: 'Basic embed',
 		description:
-			'Hello-world experience embed: one experience id and one Experience component. No custom speak or listen UI.',
+			'Show a preview of the London coffee shop. Select Play to load the player and order a coffee.',
 		category: 'Getting started',
 		kind: 'embed',
 		frameworks: ['sveltekit', 'vanilla', 'nextjs', 'react-vite'],
@@ -47,7 +48,7 @@ export const examples: ExampleMetadata[] = [
 		localPort: 4001,
 		liveAppUrl: hostedUrl('basic-embed'),
 		liveDemoMode: 'live',
-		meetExperienceUrl: 'https://www.liforma.ai/meet',
+		meetExperienceUrl: externalLinks.meetExperience,
 		specPath: 'examples/basic-embed/spec.md'
 	},
 	{
@@ -63,7 +64,7 @@ export const examples: ExampleMetadata[] = [
 		localPort: 4002,
 		liveAppUrl: hostedUrl('experience-widget'),
 		liveDemoMode: 'live',
-		meetExperienceUrl: 'https://www.liforma.ai/meet',
+		meetExperienceUrl: externalLinks.meetExperience,
 		specPath: 'examples/experience-widget/spec.md'
 	},
 	{

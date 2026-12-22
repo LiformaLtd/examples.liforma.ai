@@ -7,7 +7,7 @@
 		This example shows a simple Experience embedded in a div on a web page.
 	</p>
 	<div class="experience">
-		<Experience experienceId="exp_t0i7acmq" />
+		<Experience experienceId="exp_rpinb71g" preview />
 	</div>
 </div>
 

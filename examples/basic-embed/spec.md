@@ -6,9 +6,9 @@ The hello-world Liforma integration: mount a single experience with no host-side
 
 ## User flow
 
-1. Page loads and mounts `<Experience experienceId="…" />` (Svelte / React) or `<liforma-experience>` (vanilla).
-2. SDK mints a public session and attaches the hosted player.
-3. User taps the player-owned start control and talks with the experience.
+1. The page shows a lightweight image and Play button with `preview`.
+2. Selecting Play loads the hosted player and requests a public session.
+3. Follow the player prompts to start talking.
 
 ## Liforma integration
 
@@ -19,7 +19,7 @@ The hello-world Liforma integration: mount a single experience with no host-side
   import { Experience } from '@liforma/client/svelte';
 </script>
 
-<Experience experienceId="exp_t0i7acmq" />
+<Experience experienceId="exp_rpinb71g" preview />
 ```
 
 ### Next.js / React (Vite)
@@ -30,7 +30,7 @@ The hello-world Liforma integration: mount a single experience with no host-side
 import { Experience } from '@liforma/client/react';
 
 export function Demo() {
-  return <Experience experienceId="exp_t0i7acmq" />;
+  return <Experience experienceId="exp_rpinb71g" preview />;
 }
 ```
 
@@ -40,7 +40,7 @@ Import from `@liforma/client/react` (not `/next` — that export is the authenti
 
 ```html
 <script src="https://cdn.liforma.ai/sdk/v2/client.js"></script>
-<liforma-experience experience-id="exp_t0i7acmq"></liforma-experience>
+<liforma-experience experience-id="exp_rpinb71g" preview></liforma-experience>
 ```
 
 ## Required UI
@@ -50,7 +50,7 @@ Import from `@liforma/client/react` (not `/next` — that export is the authenti
 
 ## Experience
 
-Default: `exp_t0i7acmq` (Examples project coffee barista).
+Default: `exp_rpinb71g` (London coffee barista).
 
 ## Frameworks
 

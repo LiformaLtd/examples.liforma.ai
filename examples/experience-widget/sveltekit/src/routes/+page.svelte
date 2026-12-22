@@ -7,7 +7,7 @@
 	 */
 	import { ExperienceWidget } from '@liforma/client/svelte';
 
-	const EXPERIENCE_ID = 'exp_t0i7acmq';
+	const EXPERIENCE_ID = 'exp_rpinb71g';
 </script>
 
 <main class="page">

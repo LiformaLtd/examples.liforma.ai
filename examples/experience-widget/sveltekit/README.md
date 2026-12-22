@@ -10,7 +10,7 @@ SvelteKit marketing-page demo of **`ExperienceWidget`** as a bottom-right site l
 </script>
 
 <ExperienceWidget
-  experienceId="exp_t0i7acmq"
+  experienceId="exp_rpinb71g"
   alt="Talk to our coffee barista"
   position="bottom-right"
   offset={16}

@@ -6,7 +6,7 @@ import { ExperienceWidget } from '@liforma/client/react';
 export default function Demo() {
 	return (
 		<ExperienceWidget
-			experienceId="exp_t0i7acmq"
+			experienceId="exp_rpinb71g"
 			alt="Talk to our coffee barista"
 			position="bottom-right"
 			offset={16}
