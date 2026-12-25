@@ -6,7 +6,7 @@
 	let { data, form }: PageProps = $props();
 	let projectId = $state(untrack(() => data.projects[0]));
 	let server = $state(untrack(() => data.authorised));
-	let stage: HTMLDivElement;
+	let stage = $state<HTMLDivElement>();
 	let speaker = $state.raw<Character>();
 	let text = $state('Hello! I can speak your text or follow your recording.');
 	let clip = $state<File>();
@@ -40,6 +40,7 @@
 				...(server ? {sessionEndpoint:'/api/character'} : {})});
 			speaker = handle;
 			handle.on('started', () => { if (speaker === handle) started = true; });
+			if (!stage) throw new Error('The Character container is unavailable.');
 			await handle.attach({container:stage, fit:'medium'});
 		} catch (cause) {
 			close();
