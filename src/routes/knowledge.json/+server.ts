@@ -7,7 +7,7 @@
  */
 import { json } from '@sveltejs/kit';
 
-import { examplesKnowledge } from '$lib/server/knowledge';
+import { examplesKnowledge } from '#lib/server/knowledge.ts';
 
 export const prerender = true;
 

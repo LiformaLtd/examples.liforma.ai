@@ -1,4 +1,4 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 
 export type Theme = 'light' | 'dark' | 'system';
 
@@ -22,11 +22,11 @@ function applyTheme(resolved: 'light' | 'dark'): void {
 
 export function initTheme(): void {
 	if (!browser) return;
-	const stored = (localStorage.getItem(STORAGE_KEY) as Theme | null) ?? 'system';
+	const stored = localStorage.getItem(STORAGE_KEY) as Theme | null ?? 'system';
 	applyTheme(resolveTheme(stored));
 
 	window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
-		const current = (localStorage.getItem(STORAGE_KEY) as Theme | null) ?? 'system';
+		const current = localStorage.getItem(STORAGE_KEY) as Theme | null ?? 'system';
 		if (current === 'system') {
 			applyTheme(resolveTheme('system'));
 		}
@@ -35,7 +35,7 @@ export function initTheme(): void {
 
 export function toggleTheme(): void {
 	if (!browser) return;
-	const stored = (localStorage.getItem(STORAGE_KEY) as Theme | null) ?? 'system';
+	const stored = localStorage.getItem(STORAGE_KEY) as Theme | null ?? 'system';
 	const resolved = resolveTheme(stored);
 	const next = resolved === 'dark' ? 'light' : 'dark';
 	localStorage.setItem(STORAGE_KEY, next);

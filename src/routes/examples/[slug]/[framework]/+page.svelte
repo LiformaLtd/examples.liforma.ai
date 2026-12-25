@@ -1,16 +1,16 @@
 <script lang="ts">
-	import CodeBlock from '$lib/components/CodeBlock.svelte';
-	import CopyPrompt from '$lib/components/CopyPrompt.svelte';
-	import { DEMO_EXPERIENCE_ID, githubTreePath, externalLinks } from '$lib/constants';
-	import { implementationSourcePath, liveDemoLabel } from '$lib/examples';
-	import { exampleLocalUrl } from '$lib/examplePorts';
+	import CodeBlock from '#lib/components/CodeBlock.svelte';
+	import CopyPrompt from '#lib/components/CopyPrompt.svelte';
+	import { DEMO_EXPERIENCE_ID, githubTreePath, externalLinks } from '#lib/constants.ts';
+	import { implementationSourcePath, liveDemoLabel } from '#lib/examples.ts';
+	import { exampleLocalUrl } from '#lib/examplePorts.ts';
 	import {
 		frameworkEmbedSnippet,
 		genericPortPrompt,
 		reactAgentPrompt,
 		sveltekitAgentPrompt,
 		vanillaAgentPrompt
-	} from '$lib/prompts';
+	} from '#lib/prompts.ts';
 	import type { PageData } from './$types';
 
 	let { data }: { data: PageData } = $props();

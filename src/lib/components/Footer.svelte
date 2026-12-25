@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { externalLinks, GITHUB_REPO } from '$lib/constants';
+	import { externalLinks, GITHUB_REPO } from '#lib/constants.ts';
 </script>
 
 <footer class="footer">

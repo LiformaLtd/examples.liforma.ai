@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import favicon from '$lib/assets/favicon.svg';
-	import Footer from '$lib/components/Footer.svelte';
-	import Header from '$lib/components/Header.svelte';
-	import '$lib/styles/global.css';
-	import { initTheme } from '$lib/theme';
+	import favicon from '#lib/assets/favicon.svg';
+	import Footer from '#lib/components/Footer.svelte';
+	import Header from '#lib/components/Header.svelte';
+	import '#lib/styles/global.css';
+	import { initTheme } from '#lib/theme.ts';
 
 	let { children } = $props();
 

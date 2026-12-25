@@ -1,5 +1,5 @@
 import { error } from '@sveltejs/kit';
-import { getExample } from '$lib/examples';
+import { getExample } from '#lib/examples.ts';
 import type { PageLoad } from './$types';
 
 export const load: PageLoad = ({ params }) => {

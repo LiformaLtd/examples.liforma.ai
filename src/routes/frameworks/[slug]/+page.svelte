@@ -1,7 +1,7 @@
 <script lang="ts">
-	import CodeBlock from '$lib/components/CodeBlock.svelte';
-	import { DEMO_EXPERIENCE_ID, githubTreePath } from '$lib/constants';
-	import { implementationSourcePath, liveDemoLabel } from '$lib/examples';
+	import CodeBlock from '#lib/components/CodeBlock.svelte';
+	import { DEMO_EXPERIENCE_ID, githubTreePath } from '#lib/constants.ts';
+	import { implementationSourcePath, liveDemoLabel } from '#lib/examples.ts';
 	import type { PageData } from './$types';
 
 	let { data }: { data: PageData } = $props();
