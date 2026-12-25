@@ -1,9 +1,9 @@
 <script lang="ts">
-	import CopyPrompt from '$lib/components/CopyPrompt.svelte';
-	import { githubRawPath, githubTreePath, externalLinks, GITHUB_REPO } from '$lib/constants';
-	import { liveDemoLabel } from '$lib/examples';
-	import { getFramework } from '$lib/frameworks';
-	import { exampleOverviewBullets } from '$lib/prompts';
+	import CopyPrompt from '#lib/components/CopyPrompt.svelte';
+	import { githubRawPath, githubTreePath, externalLinks, GITHUB_REPO } from '#lib/constants.ts';
+	import { liveDemoLabel } from '#lib/examples.ts';
+	import { getFramework } from '#lib/frameworks.ts';
+	import { exampleOverviewBullets } from '#lib/prompts.ts';
 	import type { PageData } from './$types';
 
 	let { data }: { data: PageData } = $props();

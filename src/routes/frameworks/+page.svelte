@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { frameworks } from '$lib/frameworks';
+	import { frameworks } from '#lib/frameworks.ts';
 </script>
 
 <svelte:head>

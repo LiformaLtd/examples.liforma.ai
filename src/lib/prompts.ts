@@ -1,7 +1,7 @@
 import { basicEmbed } from './embedSnippet';
-import { DEMO_EXPERIENCE_ID } from '$lib/constants';
-import type { ExampleKind, ExampleMetadata } from '$lib/examples';
-import type { SupportedFramework } from '$lib/frameworks';
+import { DEMO_EXPERIENCE_ID } from '#lib/constants.ts';
+import type { ExampleKind, ExampleMetadata } from '#lib/examples.ts';
+import type { SupportedFramework } from '#lib/frameworks.ts';
 
 export function sveltekitAgentPrompt(example: ExampleMetadata): string {
 	if (example.slug === 'elevenlabs-embed') {

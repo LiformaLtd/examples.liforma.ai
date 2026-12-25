@@ -1,5 +1,5 @@
 import { externalLinks } from './constants';
-import type { SupportedFramework } from '$lib/frameworks';
+import type { SupportedFramework } from '#lib/frameworks.ts';
 
 /** Drives gallery copy and framework detail pages. */
 export type ExampleKind = 'embed' | 'widget' | 'lessons' | 'presenter';

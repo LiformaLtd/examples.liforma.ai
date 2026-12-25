@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { examples, liveDemoLabel } from '$lib/examples';
+	import { examples, liveDemoLabel } from '#lib/examples.ts';
 </script>
 
 <svelte:head>

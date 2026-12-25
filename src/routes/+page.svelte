@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { examples, liveDemoLabel } from '$lib/examples';
-	import { GITHUB_REPO } from '$lib/constants';
-	import { frameworks } from '$lib/frameworks';
+	import { examples, liveDemoLabel } from '#lib/examples.ts';
+	import { GITHUB_REPO } from '#lib/constants.ts';
+	import { frameworks } from '#lib/frameworks.ts';
 
 	const byoExamples = examples.filter((example) => example.features.includes('BYO voice'));
 	const otherExamples = examples.filter((example) => !example.features.includes('BYO voice'));

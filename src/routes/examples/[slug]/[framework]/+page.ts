@@ -1,6 +1,6 @@
 import { error } from '@sveltejs/kit';
-import { getExample, isImplementationAvailable } from '$lib/examples';
-import { getFramework, isSupportedFramework } from '$lib/frameworks';
+import { getExample, isImplementationAvailable } from '#lib/examples.ts';
+import { getFramework, isSupportedFramework } from '#lib/frameworks.ts';
 import type { PageLoad } from './$types';
 
 export const load: PageLoad = ({ params }) => {

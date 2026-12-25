@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { externalLinks, GITHUB_REPO } from '$lib/constants';
-	import { toggleTheme } from '$lib/theme';
+	import { externalLinks, GITHUB_REPO } from '#lib/constants.ts';
+	import { toggleTheme } from '#lib/theme.ts';
 	import IconSun from '~icons/tabler/sun';
 </script>
 
