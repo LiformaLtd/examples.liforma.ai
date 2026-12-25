@@ -106,6 +106,19 @@ export const examples: ExampleMetadata[] = [
 		specPath: 'examples/guided-practice/spec.md'
 	},
 	{
+		slug: 'character',
+		title: 'Animate a Character',
+		description: 'Use text, an audio file or a live audio track. Compare two project pipelines with the same Character.',
+		category: 'Integration',
+		kind: 'presenter',
+		frameworks: ['sveltekit'],
+		features: ['Character.create()', 'Browser-only', 'Server authentication', 'Streaming audio'],
+		githubPath: 'examples/character',
+		localPort: 4011,
+		liveDemoMode: 'local-only',
+		specPath: 'examples/character/spec.md'
+	},
+	{
 		slug: 'speak-playground',
 		title: 'Speak playground',
 		description:
