@@ -117,7 +117,7 @@ npx serve . -l tcp://localhost:${example.localPort}
 			<p>
 				Each lesson has its own <code>experienceId</code> in <code>src/lib/lessons.ts</code> (SvelteKit) or
 				<code>lessons.js</code> (vanilla). Every ID maps to a Liforma Experience with a different scenario,
-				location, and tutor prompt — for example café lessons use <code>{DEMO_EXPERIENCE_ID}</code>.
+				location, and tutor prompt — each lesson has its own published ID.
 			</p>
 		{:else if example.kind === 'embed' || example.kind === 'widget'}
 			<h2>Experience id</h2>

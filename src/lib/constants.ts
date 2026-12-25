@@ -1,6 +1,6 @@
 export const GITHUB_REPO = 'https://github.com/LiformaLtd/examples.liforma.ai';
 
-export const DEMO_EXPERIENCE_ID = 'exp_t0i7acmq';
+export const DEMO_EXPERIENCE_ID = 'exp_rpinb71g';
 
 export const externalLinks = {
 	www: 'https://www.liforma.ai',
@@ -9,7 +9,7 @@ export const externalLinks = {
 	docsQuickStart: 'https://docs.liforma.ai/getting-started/quick-start',
 	docsEmbed: 'https://docs.liforma.ai/guides/embed',
 	docsWebComponent: 'https://docs.liforma.ai/sdk-reference/web-component',
-	meetExperience: 'https://www.liforma.ai/meet/demo-spanish-cafe'
+	meetExperience: 'https://www.liforma.ai/e/rpinb71g'
 } as const;
 
 export function githubTreePath(path: string): string {
