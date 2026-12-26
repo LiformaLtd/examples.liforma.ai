@@ -7,7 +7,7 @@
 		"dev": "vite dev",
 		"build": "vite build",
 		"preview": "vite preview",
-		"prepare": "svelte-kit sync || echo '' && simple-git-hooks",
+		"prepare": "svelte-kit sync && simple-git-hooks",
 		"check": "svelte-kit sync && svelte-check --config ./vite.config.ts --tsconfig ./tsconfig.json",
 		"check:watch": "svelte-kit sync && svelte-check --config ./vite.config.ts --tsconfig ./tsconfig.json --watch",
 		"lint": "eslint .",
